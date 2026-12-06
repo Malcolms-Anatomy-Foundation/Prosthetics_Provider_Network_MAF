@@ -1,180 +1,25 @@
+
 [
   {
-    "provider_name": "Lagos Prosthetics & Rehab Center",
+    "provider_id": "MAF-PRV-000001",
+    "provider_name": "Example Prosthetics and Rehabilitation Centre",
     "country": "Nigeria",
     "region": "Lagos",
-    "provider_type": "Clinic",
+    "provider_type": "Prosthetics and Orthotics Clinic",
     "services_offered": [
       "Lower Limb Prosthetics",
-      "Rehabilitation Therapy"
-    ],
-    "contact_person": "Dr. Adewale Johnson",
-    "phone_number": "+2348012345678",
-    "email": "info@lagosprosthetics.ng",
-    "website": "https://lagosprosthetics.ng",
-    "physical_address": "12 Admiralty Way, Lekki, Lagos",
-    "social_media": "@lagosprosthetics"
-  },
-  {
-    "provider_name": "Nairobi Mobility Solutions",
-    "country": "Kenya",
-    "region": "Nairobi",
-    "provider_type": "Clinic",
-    "services_offered": [
       "Prosthetic Fitting",
-      "Mobility Training"
+      "Prosthetic Repairs",
+      "Clinical Assessment"
     ],
-    "contact_person": "Dr. Miriam Wekesa",
-    "phone_number": "+254712345678",
-    "email": "contact@nairobimobility.co.ke",
-    "website": "https://nairobimobility.co.ke",
-    "physical_address": "Kenyatta Avenue, Nairobi",
-    "social_media": "@nairobimobility"
-  },
-  {
-    "provider_name": "Cape OrthoTech",
-    "country": "South Africa",
-    "region": "Cape Town",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Lower Limb Prosthetics",
-      "Upper Limb Prosthetics",
-      "Orthopedic Support"
-    ],
-    "contact_person": "Dr. Johan van der Merwe",
-    "phone_number": "+27821234567",
-    "email": "info@capeorthotech.co.za",
-    "website": "https://capeorthotech.co.za",
-    "physical_address": "Long Street, Cape Town",
-    "social_media": "@capeorthotech"
-  },
-  {
-    "provider_name": "Accra Limb Care Institute",
-    "country": "Ghana",
-    "region": "Accra",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Lower Limb Prosthetics",
-      "Upper Limb Prosthetics",
-      "Physiotherapy"
-    ],
-    "contact_person": "Dr. Kojo Mensah",
-    "phone_number": "+233201234567",
-    "email": "info@accralimcare.gh",
-    "website": "https://accralimcare.gh",
-    "physical_address": "Ring Road Central, Accra",
-    "social_media": "@accralimcare"
-  },
-  {
-    "provider_name": "Cairo Mobility & Prosthetics Hub",
-    "country": "Egypt",
-    "region": "Cairo",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Lower Limb Prosthetics",
-      "Upper Limb Prosthetics"
-    ],
-    "contact_person": "Dr. Ahmed Hassan",
-    "phone_number": "+201012345678",
-    "email": "support@cairomobility.eg",
-    "website": "https://cairomobility.eg",
-    "physical_address": "Nasr City, Cairo",
-    "social_media": "@cairomobility"
-  },
-  {
-    "provider_name": "Addis Ababa Prosthetic Care Unit",
-    "country": "Ethiopia",
-    "region": "Addis Ababa",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Prosthetic Manufacturing",
-      "Rehabilitation Therapy"
-    ],
-    "contact_person": "Dr. Selam Tesfaye",
-    "phone_number": "+251911234567",
-    "email": "info@addisprosthetics.et",
-    "website": "https://addisprosthetics.et",
-    "physical_address": "Bole Road, Addis Ababa",
-    "social_media": "@addisprosthetics"
-  },
-  {
-    "provider_name": "Abuja Orthopedic & Prosthetic Center",
-    "country": "Nigeria",
-    "region": "Abuja",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Custom Prosthetics",
-      "Rehabilitation Therapy"
-    ],
-    "contact_person": "Dr. Emeka Okafor",
-    "phone_number": "+2348098765432",
-    "email": "info@abujaortho.ng",
-    "website": "https://abujaortho.ng",
-    "physical_address": "Central Business District, Abuja",
-    "social_media": "@abujaortho"
-  },
-  {
-    "provider_name": "Dakar Mobility Initiative",
-    "country": "Senegal",
-    "region": "Dakar",
-    "provider_type": "NGO",
-    "services_offered": [
-      "Affordable Prosthetics Programs",
-      "Disability Inclusion Programs"
-    ],
-    "contact_person": "Fatou Ndiaye",
-    "phone_number": "+221771234567",
-    "email": "contact@dakarmobility.sn",
-    "website": "https://dakarmobility.sn",
-    "physical_address": "Plateau, Dakar",
-    "social_media": "@dakarmobility"
-  },
-  {
-    "provider_name": "Kigali Prosthetics Network",
-    "country": "Rwanda",
-    "region": "Kigali",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Prosthetic Fitting",
-      "Rehabilitation Therapy"
-    ],
-    "contact_person": "Dr. Jean Claude Niyonsaba",
-    "phone_number": "+250788123456",
-    "email": "info@kigali-prosthetics.rw",
-    "website": "https://kigali-prosthetics.rw",
-    "physical_address": "Kigali City Center",
-    "social_media": "@kigalimobility"
-  },
-  {
-    "provider_name": "NAVU Prosthetic Systems",
-    "country": "South Africa",
-    "region": "Johannesburg",
-    "provider_type": "Manufacturer",
-    "services_offered": [
-      "Prosthetic Components Supply",
-      "Prosthetic Manufacturing"
-    ],
-    "contact_person": "Sarah Williams",
-    "phone_number": "+27112345678",
-    "email": "info@navu.co.za",
-    "website": "https://navu.co.za",
-    "physical_address": "Sandton, Johannesburg",
-    "social_media": "@navuprosthetics"
-  },
-  {
-    "provider_name": "Mombasa Prosthetic Care Centre",
-    "country": "Kenya",
-    "region": "Mombasa",
-    "provider_type": "Clinic",
-    "services_offered": [
-      "Lower Limb Prosthetics",
-      "Prosthetic Fitting"
-    ],
-    "contact_person": "Dr. Amina Hassan",
-    "phone_number": "+254722345678",
-    "email": "info@mombasaprosthetics.co.ke",
-    "website": "https://mombasaprosthetics.co.ke",
-    "physical_address": "Moi Avenue, Mombasa",
-    "social_media": "@mombasaprosthetics"
+    "contact_person": null,
+    "phone_number": null,
+    "email": null,
+    "website": null,
+    "physical_address": null,
+    "social_media": null,
+    "verification_status": "verified",
+    "verification_sources": [],
+    "last_verified": "2026-12-06"
   }
 ]
