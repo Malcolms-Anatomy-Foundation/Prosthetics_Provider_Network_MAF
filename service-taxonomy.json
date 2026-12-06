@@ -1,20 +1,35 @@
-[
-  "Lower Limb Prosthetics",
-  "Upper Limb Prosthetics",
-  "Custom Prosthetic Fabrication",
-  "Prosthetic Fitting",
-  "Prosthetic Repairs",
-  "Prosthetic Components Supply",
-  "Orthotics",
-  "Rehabilitation Therapy",
-  "Physiotherapy",
-  "Occupational Therapy",
-  "Mobility Training",
-  "Wheelchair Services",
-  "Assistive Devices",
-  "Clinical Assessment",
-  "Home-Based Rehabilitation",
-  "Community Outreach",
-  "Disability Inclusion Programs",
-  "Research and Training"
-]
+
+{
+  "provider_types": [
+    "Prosthetics and Orthotics Clinic",
+    "Rehabilitation Centre",
+    "Hospital",
+    "Prosthetics Manufacturer",
+    "Orthotics Manufacturer",
+    "Assistive Technology Provider",
+    "Prosthetic Components Supplier",
+    "Disability Support Organisation",
+    "Government Facility",
+    "Academic and Research Institution"
+  ],
+  "services": [
+    "Lower Limb Prosthetics",
+    "Upper Limb Prosthetics",
+    "Custom Prosthetic Fabrication",
+    "Prosthetic Fitting",
+    "Prosthetic Repairs",
+    "Prosthetic Components Supply",
+    "Orthotics",
+    "Rehabilitation Therapy",
+    "Physiotherapy",
+    "Occupational Therapy",
+    "Mobility Training",
+    "Wheelchair Services",
+    "Assistive Devices",
+    "Clinical Assessment",
+    "Home-Based Rehabilitation",
+    "Community Outreach",
+    "Disability Inclusion Programs",
+    "Research and Training"
+  ]
+}
